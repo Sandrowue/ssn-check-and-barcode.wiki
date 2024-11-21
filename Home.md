@@ -411,5 +411,6 @@ app.exec()
 ```
 
 # Signal slott rakenne
-![Signal drawio](https://github.com/user-attachments/assets/e466da7b-ac86-407c-bb1c-fe3e5c6160d9)
+![Signal drawio](https://github.com/user-attachments/assets/eea29fb1-855e-44cb-aeea-a3426ed479b2)
+
 
