@@ -410,6 +410,6 @@ window.show()
 app.exec()
 ```
 
-# Signlal slott rakenne
+# Signal slott rakenne
 ![Signal drawio](https://github.com/user-attachments/assets/e466da7b-ac86-407c-bb1c-fe3e5c6160d9)
 
